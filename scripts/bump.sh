@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 if [[ $# -eq 0 ]]; then
-  set -- Sift Lumen Period Flurry Orbit
+  set -- Sift Lumen Period Flurry Orbit Ferry
 fi
 for app in "$@"; do
   cask="Casks/$(echo "${app}" | tr '[:upper:]' '[:lower:]').rb"

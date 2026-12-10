@@ -22,6 +22,7 @@ Odinstalowanie razem z danymi: `brew uninstall --zap --cask sift`.
 | `period` | [Period](https://github.com/gaddlyfr/Period) — plan lekcji z Librusa |
 | `flurry` | [Flurry](https://github.com/gaddlyfr/Flurry) — pogoda na ekranie |
 | `orbit` | [Orbit](https://github.com/gaddlyfr/Orbit) — hub aplikacji w pasku menu |
+| `ferry` | [Ferry](https://github.com/gaddlyfr/Ferry) — pliki i schowek między Makiem a Windowsem |
 
 Aplikacje są podpisane ad hoc (bez notaryzacji Apple), dlatego cask po instalacji zdejmuje atrybut kwarantanny.
 
