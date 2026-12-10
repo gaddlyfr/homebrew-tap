@@ -12,16 +12,14 @@ cask "flurry" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Flurry.app"
 
   # Aplikacja jest podpisana ad hoc (bez notaryzacji) — zdejmujemy kwarantannę, żeby macOS jej nie blokował.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Flurry.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Flurry.app"], must_succeed: false
   end
 
-  zap trash: [
-    "~/Library/Preferences/com.local.flurry.plist",
-  ]
+  zap trash: "~/Library/Preferences/com.local.flurry.plist"
 end
