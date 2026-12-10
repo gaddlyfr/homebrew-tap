@@ -1,6 +1,6 @@
 cask "period" do
-  version "1.3.0"
-  sha256 "eb8036a973c583ee5852806cc0a7b57ff368fcbb5dcc292561510188b81630ff"
+  version "1.4.0"
+  sha256 "8beac122877ad7632235c081612397352275f0348fecab9f3ff56f5b1d32c8d8"
 
   url "https://github.com/gaddlyfr/Period/releases/download/v#{version}/Period-#{version}.zip"
   name "Period"
