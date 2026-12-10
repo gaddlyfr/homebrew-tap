@@ -1,6 +1,6 @@
 cask "flurry" do
-  version "1.4.3"
-  sha256 "4c67fb0f2fa3f3f71ac286f85482e1f8ef08d91546a9db060baa5441700fa13f"
+  version "1.4.4"
+  sha256 "6ea027c6089f999aa12ef4c8a37c1906d90ee9a910f39ae3912d8b449f253222"
 
   url "https://github.com/gaddlyfr/Flurry/releases/download/v#{version}/Flurry-#{version}.zip"
   name "Flurry"
