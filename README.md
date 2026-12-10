@@ -3,6 +3,8 @@
 Moje aplikacje na Maca do instalacji przez [Homebrew](https://brew.sh).
 
 ```bash
+brew tap gaddlyfr/tap
+brew trust gaddlyfr/tap        # nowy Homebrew wymaga zaufania do tapów spoza Homebrew
 brew install --cask gaddlyfr/tap/sift
 brew install --cask gaddlyfr/tap/lumen
 brew install --cask gaddlyfr/tap/period
