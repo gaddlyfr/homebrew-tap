@@ -1,0 +1,33 @@
+# Homebrew tap — aplikacje Gaddly
+
+Moje aplikacje na Maca do instalacji przez [Homebrew](https://brew.sh).
+
+```bash
+brew install --cask gaddlyfr/tap/sift
+brew install --cask gaddlyfr/tap/lumen
+brew install --cask gaddlyfr/tap/period
+brew install --cask gaddlyfr/tap/flurry
+```
+
+Aktualizacja: `brew upgrade --cask sift` (albo `brew upgrade` dla wszystkich).
+Odinstalowanie razem z danymi: `brew uninstall --zap --cask sift`.
+
+| Cask | Aplikacja |
+|---|---|
+| `sift` | [Sift](https://github.com/gaddlyfr/Sift) — optymalizator i sprzątanie Maca |
+| `lumen` | [Lumen](https://github.com/gaddlyfr/Lumen) — żywa tapeta i wygaszacz |
+| `period` | [Period](https://github.com/gaddlyfr/Period) — plan lekcji z Librusa |
+| `flurry` | [Flurry](https://github.com/gaddlyfr/Flurry) — pogoda na ekranie |
+
+Aplikacje są podpisane ad hoc (bez notaryzacji Apple), dlatego cask po instalacji zdejmuje atrybut kwarantanny.
+
+## Nowe wydanie
+
+```bash
+./scripts/bump.sh          # wszystkie casky do najnowszych wydań
+./scripts/bump.sh Sift     # tylko jeden
+```
+
+## Licencja
+
+MIT — zobacz [LICENSE](LICENSE).
