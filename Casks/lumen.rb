@@ -1,6 +1,6 @@
 cask "lumen" do
-  version "1.3.0"
-  sha256 "d74b225201d02497dc618806b16f729390494f72be67564dec4743003557742e"
+  version "1.3.1"
+  sha256 "1202a191fd8fd59a937f754914ba8e6967a53438889b2cac7fb62af4cf0f60f5"
 
   url "https://github.com/gaddlyfr/Lumen/releases/download/v#{version}/Lumen-#{version}.zip"
   name "Lumen"
