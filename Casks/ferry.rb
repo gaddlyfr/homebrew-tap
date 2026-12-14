@@ -1,6 +1,6 @@
 cask "ferry" do
-  version "2.1.0"
-  sha256 "c5bff22c68e6a3bed3d2c3cda624827e7a2e5a248c573ef1caabcfe3e8895ef5"
+  version "2.1.1"
+  sha256 "863b2cb6c7537df21038c99f891671f0c980a7a4be1dbfca638caf65619feaa1"
 
   url "https://github.com/gaddlyfr/Ferry/releases/download/v#{version}/Ferry-#{version}.zip"
   name "Ferry"
