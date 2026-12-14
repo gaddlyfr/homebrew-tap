@@ -1,6 +1,6 @@
 cask "sift" do
-  version "1.3.4"
-  sha256 "cc3f00309218715005f2fbb45e207b458b519e321c91bcabe4d023552a59c75a"
+  version "1.4.0"
+  sha256 "f10ad0f03320d0e8cb53ae0ff4640cfc1ad80c80ad7fc5f88ebd2ec4b44d40b0"
 
   url "https://github.com/gaddlyfr/Sift/releases/download/v#{version}/Sift-#{version}.zip"
   name "Sift"
