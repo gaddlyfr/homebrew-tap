@@ -1,6 +1,6 @@
 cask "orbit" do
-  version "1.3.0"
-  sha256 "751b57032a1a6232b7036cf1d714f3b74719126c942adf279669c61361dc10ae"
+  version "1.4.0"
+  sha256 "81fc84f87052856a4952bddd28fb01754ed18f3c01a1dde62e706dbfbedb7f56"
 
   url "https://github.com/gaddlyfr/Orbit/releases/download/v#{version}/Orbit-#{version}.zip"
   name "Orbit"
