@@ -10,6 +10,7 @@ brew install --cask gaddlyfr/tap/lumen
 brew install --cask gaddlyfr/tap/period
 brew install --cask gaddlyfr/tap/flurry
 brew install --cask gaddlyfr/tap/orbit
+brew install --cask gaddlyfr/tap/tally
 ```
 
 Aktualizacja: `brew upgrade --cask sift` (albo `brew upgrade` dla wszystkich).
@@ -23,6 +24,7 @@ Odinstalowanie razem z danymi: `brew uninstall --zap --cask sift`.
 | `flurry` | [Flurry](https://github.com/gaddlyfr/Flurry) — pogoda na ekranie |
 | `orbit` | [Orbit](https://github.com/gaddlyfr/Orbit) — hub aplikacji w pasku menu |
 | `ferry` | [Ferry](https://github.com/gaddlyfr/Ferry) — pliki i schowek między Makiem a Windowsem |
+| `tally` | [Tally](https://github.com/gaddlyfr/Tally) — statystyki Twojego kodu |
 
 Aplikacje są podpisane ad hoc (bez notaryzacji Apple), dlatego cask po instalacji zdejmuje atrybut kwarantanny.
 
